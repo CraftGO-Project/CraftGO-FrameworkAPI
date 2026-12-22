@@ -6,3 +6,4 @@
 - 구현(SQL, Redis 클라이언트, CoreServer 통신)은 넣지 않습니다.
 - 판: 태그 `vN.M.P`, N = `FrameworkApi.VERSION`. 릴리스 워크플로가 둘이 같은지 봅니다.
 - 검사: `./gradlew build` (JDK 21).
+- 화면을 만들기 전에: [DESIGN.md](DESIGN.md)가 가리키는 CraftGO-DesignSystem의 디자인 기준 (배치, 탭과 팝업, 색, 아이콘)
