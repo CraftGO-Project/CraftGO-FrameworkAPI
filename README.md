@@ -1,3 +1,13 @@
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo.svg">
+    <img alt="CraftGO FrameworkAPI" src="assets/logo.png" width="641">
+  </picture>
+</p>
+<!-- /logo -->
+
 # CraftGO-FrameworkAPI
 
 CraftGO의 마크 서버 쪽 모듈(Kotlin, Paper/Folia 1.21.11 플러그인)이 **컴파일할 때 쓰는 API**입니다.
